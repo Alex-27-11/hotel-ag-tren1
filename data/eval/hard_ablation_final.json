@@ -1,0 +1,1632 @@
+{
+  "version": 2,
+  "cases_file": "data/eval/retrieval_hard.json",
+  "results": [
+    {
+      "mode": "dense",
+      "positive_cases": 20,
+      "evaluated": 20,
+      "skipped": 0,
+      "recall_at_candidates": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 0.925,
+      "negative_cases": 0,
+      "false_positives": 0,
+      "false_positive_queries": [],
+      "misses": [],
+      "details": [
+        {
+          "query": "Куда пойти купаться в декабре, если на улице холодно?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "06_faq.md",
+              "section": "Где поплавать зимой?",
+              "score": 0.757
+            },
+            {
+              "source": "07_spa.md",
+              "section": "Открытый бассейн на крыше и спа",
+              "score": 0.7129
+            },
+            {
+              "source": "02_amenities.md",
+              "section": "Крытый бассейн в спа-центре",
+              "score": 0.7046
+            },
+            {
+              "source": "07_spa.md",
+              "section": "Спа-центр «Глубина» и крытый бассейн",
+              "score": 0.7024
+            }
+          ]
+        },
+        {
+          "query": "В каком ресторане подают устрицы и есть сырой бар?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "04_dining.md",
+              "section": "Ресторан «Соль»",
+              "score": 0.7474
+            },
+            {
+              "source": "04_dining.md",
+              "section": "Почему «Соль» закрыта в понедельник",
+              "score": 0.7074
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Где поужинать морепродуктами?",
+              "score": 0.691
+            },
+            {
+              "source": "00_profile.md",
+              "section": "Рестораны, бары и рум-сервис",
+              "score": 0.6815
+            }
+          ]
+        },
+        {
+          "query": "Хотим морепродукты в понедельник вечером — куда идти?",
+          "rank": 2,
+          "top": [
+            {
+              "source": "06_faq.md",
+              "section": "Где поужинать морепродуктами?",
+              "score": 0.7967
+            },
+            {
+              "source": "04_dining.md",
+              "section": "Почему «Соль» закрыта в понедельник",
+              "score": 0.7749
+            },
+            {
+              "source": "04_dining.md",
+              "section": "Ресторан «Соль»",
+              "score": 0.7457
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Какой ресторан закрыт в понедельник?",
+              "score": 0.7361
+            }
+          ]
+        },
+        {
+          "query": "У нас фургон высотой 2,4 метра с боксом на крыше. Где припарковаться?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "02_amenities.md",
+              "section": "Парковка для высоких автомобилей",
+              "score": 0.8003
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Куда поставить высокий микроавтобус?",
+              "score": 0.7892
+            },
+            {
+              "source": "00_profile.md",
+              "section": "Парковка и транспорт",
+              "score": 0.7097
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Есть ли парковка для гостей с инвалидностью?",
+              "score": 0.7071
+            }
+          ]
+        },
+        {
+          "query": "Можно ли оставить электромобиль на зарядке на всю ночь?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "06_faq.md",
+              "section": "Есть ли зарядка для электромобилей?",
+              "score": 0.7225
+            },
+            {
+              "source": "02_amenities.md",
+              "section": "Парковка для электромобилей",
+              "score": 0.7121
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Можно ли заряжать электросамокат в номере?",
+              "score": 0.6976
+            },
+            {
+              "source": "13_safety.md",
+              "section": "Запреты, самокаты и дроны",
+              "score": 0.6826
+            }
+          ]
+        },
+        {
+          "query": "Ребёнку 3 года. Пустят ли его в крытый бассейн?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "06_faq.md",
+              "section": "Можно ли с ребёнком в бассейн?",
+              "score": 0.8197
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Можно ли с ребёнком в спа?",
+              "score": 0.7997
+            },
+            {
+              "source": "02_amenities.md",
+              "section": "Крытый бассейн в спа-центре",
+              "score": 0.7887
+            },
+            {
+              "source": "11_kids.md",
+              "section": "Бассейны для детей",
+              "score": 0.7886
+            }
+          ]
+        },
+        {
+          "query": "Мы приедем на поезде в 7 утра. Можно ли заселиться сразу?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "06_faq.md",
+              "section": "Можно ли заехать раньше 14:00?",
+              "score": 0.7815
+            },
+            {
+              "source": "01_policies.md",
+              "section": "Ранний заезд",
+              "score": 0.7812
+            },
+            {
+              "source": "00_profile.md",
+              "section": "Время заезда и выезда",
+              "score": 0.7487
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Можно ли заселиться ночью?",
+              "score": 0.7439
+            }
+          ]
+        },
+        {
+          "query": "Сколько доплатить, если я хочу остаться в номере до 16:00?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "01_policies.md",
+              "section": "Поздний выезд",
+              "score": 0.8213
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Можно ли выехать позже 12:00?",
+              "score": 0.8162
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Можно ли продлить номер ещё на одну ночь?",
+              "score": 0.7944
+            },
+            {
+              "source": "00_profile.md",
+              "section": "Время заезда и выезда",
+              "score": 0.7733
+            }
+          ]
+        },
+        {
+          "query": "У меня Suite. Можно остаться до 15:00 и не платить?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "06_faq.md",
+              "section": "Бесплатный ли поздний выезд в Suite?",
+              "score": 0.8268
+            },
+            {
+              "source": "01_policies.md",
+              "section": "Поздний выезд",
+              "score": 0.8071
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Можно ли выехать позже 12:00?",
+              "score": 0.7709
+            },
+            {
+              "source": "00_profile.md",
+              "section": "Время заезда и выезда",
+              "score": 0.7599
+            }
+          ]
+        },
+        {
+          "query": "Куда деть чемоданы после выезда, если поезд вечером?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "15_services.md",
+              "section": "Багаж и необычный багаж",
+              "score": 0.7639
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Можно ли оставить багаж до заезда?",
+              "score": 0.7589
+            },
+            {
+              "source": "15_services.md",
+              "section": "Багаж и необычный багаж",
+              "score": 0.7548
+            },
+            {
+              "source": "01_policies.md",
+              "section": "Заезд и выезд",
+              "score": 0.729
+            }
+          ]
+        },
+        {
+          "query": "Нужно постирать рубашку за 4 часа. Это возможно?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "06_faq.md",
+              "section": "Есть ли прачечная?",
+              "score": 0.7475
+            },
+            {
+              "source": "02_amenities.md",
+              "section": "Прачечная и химчистка",
+              "score": 0.7457
+            },
+            {
+              "source": "15_services.md",
+              "section": "Прачечная, прайс и химчистка",
+              "score": 0.7327
+            },
+            {
+              "source": "15_services.md",
+              "section": "Прачечная, прайс и химчистка",
+              "score": 0.7224
+            }
+          ]
+        },
+        {
+          "query": "Можно ли 10-летнему ребёнку в сауну?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "06_faq.md",
+              "section": "С какого возраста пускают в сауну?",
+              "score": 0.8106
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Можно ли с ребёнком в спа?",
+              "score": 0.7881
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Есть ли детские спа-процедуры?",
+              "score": 0.7787
+            },
+            {
+              "source": "07_spa.md",
+              "section": "Правила посещения спа и детское время",
+              "score": 0.7736
+            }
+          ]
+        },
+        {
+          "query": "Мы придём на завтрак в 11:00. Ещё кормят?",
+          "rank": 2,
+          "top": [
+            {
+              "source": "03_rooms.md",
+              "section": "Завтрак и поздний выезд",
+              "score": 0.7623
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Во сколько завтрак?",
+              "score": 0.7565
+            },
+            {
+              "source": "02_amenities.md",
+              "section": "Завтрак",
+              "score": 0.7522
+            },
+            {
+              "source": "04_dining.md",
+              "section": "Ресторан «Причал»: завтрак, обед и ужин",
+              "score": 0.7486
+            }
+          ]
+        },
+        {
+          "query": "Подойдёт ли Deluxe 201 для семьи с двумя детьми?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "06_faq.md",
+              "section": "Сколько гостей вмещает Deluxe?",
+              "score": 0.8076
+            },
+            {
+              "source": "03_rooms.md",
+              "section": "Deluxe 201",
+              "score": 0.7974
+            },
+            {
+              "source": "03_rooms.md",
+              "section": "Family или Deluxe с диваном",
+              "score": 0.7744
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Чем Family отличается от Deluxe с диваном?",
+              "score": 0.7732
+            }
+          ]
+        },
+        {
+          "query": "Нас пятеро. В каком номере можно жить?",
+          "rank": 2,
+          "top": [
+            {
+              "source": "03_rooms.md",
+              "section": "Family 302 — временно закрыт",
+              "score": 0.7772
+            },
+            {
+              "source": "11_kids.md",
+              "section": "Family-номера",
+              "score": 0.7733
+            },
+            {
+              "source": "03_rooms.md",
+              "section": "Family 301",
+              "score": 0.7625
+            },
+            {
+              "source": "03_rooms.md",
+              "section": "Family или Deluxe с диваном",
+              "score": 0.7545
+            }
+          ]
+        },
+        {
+          "query": "Можно ли посадить 50 человек в конференц-зале театром?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "06_faq.md",
+              "section": "Есть ли конференц-зал?",
+              "score": 0.7693
+            },
+            {
+              "source": "08_events.md",
+              "section": "Конференц-зал «Гавань» и оборудование",
+              "score": 0.7457
+            },
+            {
+              "source": "00_profile.md",
+              "section": "Конференции и мероприятия",
+              "score": 0.7302
+            },
+            {
+              "source": "08_events.md",
+              "section": "Деловые и свадебные пакеты",
+              "score": 0.6873
+            }
+          ]
+        },
+        {
+          "query": "Сколько будет стоить кофе-брейк на 20 человек?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "08_events.md",
+              "section": "Кофе-брейки и обеды",
+              "score": 0.7816
+            },
+            {
+              "source": "08_events.md",
+              "section": "Деловые и свадебные пакеты",
+              "score": 0.7717
+            },
+            {
+              "source": "08_events.md",
+              "section": "Деловые и свадебные пакеты",
+              "score": 0.7256
+            },
+            {
+              "source": "04_dining.md",
+              "section": "Бронирование, алкоголь и напитки",
+              "score": 0.7072
+            }
+          ]
+        },
+        {
+          "query": "Разрешён ли фейерверк на свадьбе?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "08_events.md",
+              "section": "Банкеты и свадьбы",
+              "score": 0.6839
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Можно ли провести свадьбу?",
+              "score": 0.6757
+            },
+            {
+              "source": "08_events.md",
+              "section": "Звук, ограничения и документы",
+              "score": 0.6737
+            },
+            {
+              "source": "13_safety.md",
+              "section": "Запреты, самокаты и дроны",
+              "score": 0.664
+            }
+          ]
+        },
+        {
+          "query": "Можно ли оплатить спа-массаж баллами «Морского клуба»?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "14_loyalty.md",
+              "section": "Программа «Морской клуб» и вступление",
+              "score": 0.7672
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Есть ли скидки?",
+              "score": 0.7427
+            },
+            {
+              "source": "14_loyalty.md",
+              "section": "Баллы: начисление и списание",
+              "score": 0.7321
+            },
+            {
+              "source": "14_loyalty.md",
+              "section": "Программа «Морской клуб» и вступление",
+              "score": 0.7199
+            }
+          ]
+        },
+        {
+          "query": "Забыл код от сейфа в номере. Что делать?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "13_safety.md",
+              "section": "Сейфы в номере и на стойке",
+              "score": 0.7573
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Есть ли в номере сейф?",
+              "score": 0.7386
+            },
+            {
+              "source": "01_policies.md",
+              "section": "Ценности и ответственность",
+              "score": 0.7384
+            },
+            {
+              "source": "13_safety.md",
+              "section": "Охрана, камеры и ключи",
+              "score": 0.7226
+            }
+          ]
+        }
+      ],
+      "settings": {
+        "top_k": 4,
+        "candidates": 20,
+        "rag_min_score": 0.7,
+        "rerank_min_prob": 0.5,
+        "rerank_model": "gemini-decision-1"
+      }
+    },
+    {
+      "mode": "hybrid",
+      "positive_cases": 20,
+      "evaluated": 20,
+      "skipped": 0,
+      "recall_at_candidates": 1.0,
+      "hit_at_k": 0.95,
+      "mrr": 0.8458,
+      "negative_cases": 0,
+      "false_positives": 0,
+      "false_positive_queries": [],
+      "misses": [],
+      "details": [
+        {
+          "query": "Куда пойти купаться в декабре, если на улице холодно?",
+          "rank": 2,
+          "top": [
+            {
+              "source": "12_seasons.md",
+              "section": "Когда бронировать и погода по месяцам",
+              "score": 1.0
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Где поплавать зимой?",
+              "score": 0.5812
+            },
+            {
+              "source": "12_seasons.md",
+              "section": "Праздники и новогодняя ночь",
+              "score": 0.5812
+            },
+            {
+              "source": "07_spa.md",
+              "section": "Открытый бассейн на крыше и спа",
+              "score": 0.5718
+            }
+          ]
+        },
+        {
+          "query": "В каком ресторане подают устрицы и есть сырой бар?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "04_dining.md",
+              "section": "Ресторан «Соль»",
+              "score": 1.0
+            },
+            {
+              "source": "04_dining.md",
+              "section": "Почему «Соль» закрыта в понедельник",
+              "score": 0.9997
+            },
+            {
+              "source": "04_dining.md",
+              "section": "Ресторан «Причал»: завтрак, обед и ужин",
+              "score": 0.9638
+            },
+            {
+              "source": "00_profile.md",
+              "section": "Рестораны, бары и рум-сервис",
+              "score": 0.961
+            }
+          ]
+        },
+        {
+          "query": "Хотим морепродукты в понедельник вечером — куда идти?",
+          "rank": 2,
+          "top": [
+            {
+              "source": "06_faq.md",
+              "section": "Где поужинать морепродуктами?",
+              "score": 1.0
+            },
+            {
+              "source": "04_dining.md",
+              "section": "Почему «Соль» закрыта в понедельник",
+              "score": 1.0
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Какой ресторан закрыт в понедельник?",
+              "score": 0.9685
+            },
+            {
+              "source": "00_profile.md",
+              "section": "Рестораны, бары и рум-сервис",
+              "score": 0.9394
+            }
+          ]
+        },
+        {
+          "query": "У нас фургон высотой 2,4 метра с боксом на крыше. Где припарковаться?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "02_amenities.md",
+              "section": "Парковка для высоких автомобилей",
+              "score": 1.0
+            },
+            {
+              "source": "00_profile.md",
+              "section": "Парковка и транспорт",
+              "score": 0.9534
+            },
+            {
+              "source": "02_amenities.md",
+              "section": "Парковка для гостей с ограниченной мобильностью",
+              "score": 0.9462
+            },
+            {
+              "source": "02_amenities.md",
+              "section": "Подземная парковка",
+              "score": 0.9458
+            }
+          ]
+        },
+        {
+          "query": "Можно ли оставить электромобиль на зарядке на всю ночь?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "06_faq.md",
+              "section": "Есть ли зарядка для электромобилей?",
+              "score": 1.0
+            },
+            {
+              "source": "02_amenities.md",
+              "section": "Парковка для электромобилей",
+              "score": 0.9839
+            },
+            {
+              "source": "13_safety.md",
+              "section": "Запреты, самокаты и дроны",
+              "score": 0.9607
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Можно ли заряжать электросамокат в номере?",
+              "score": 0.9462
+            }
+          ]
+        },
+        {
+          "query": "Ребёнку 3 года. Пустят ли его в крытый бассейн?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "06_faq.md",
+              "section": "Можно ли с ребёнком в бассейн?",
+              "score": 1.0
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Можно ли с ребёнком в спа?",
+              "score": 0.9839
+            },
+            {
+              "source": "07_spa.md",
+              "section": "Правила посещения спа и детское время",
+              "score": 0.9462
+            },
+            {
+              "source": "02_amenities.md",
+              "section": "Крытый бассейн в спа-центре",
+              "score": 0.9385
+            }
+          ]
+        },
+        {
+          "query": "Мы приедем на поезде в 7 утра. Можно ли заселиться сразу?",
+          "rank": 6,
+          "top": [
+            {
+              "source": "06_faq.md",
+              "section": "Что будет, если я не приеду?",
+              "score": 1.0
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Можно ли заселиться ночью?",
+              "score": 0.9985
+            },
+            {
+              "source": "01_policies.md",
+              "section": "Документы, возраст гостей и алкоголь",
+              "score": 0.8607
+            },
+            {
+              "source": "01_policies.md",
+              "section": "Поздний выезд",
+              "score": 0.8597
+            }
+          ]
+        },
+        {
+          "query": "Сколько доплатить, если я хочу остаться в номере до 16:00?",
+          "rank": 4,
+          "top": [
+            {
+              "source": "06_faq.md",
+              "section": "Во сколько заезд и выезд?",
+              "score": 1.0
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Можно ли продлить номер ещё на одну ночь?",
+              "score": 0.971
+            },
+            {
+              "source": "01_policies.md",
+              "section": "Ранний заезд",
+              "score": 0.9334
+            },
+            {
+              "source": "00_profile.md",
+              "section": "Время заезда и выезда",
+              "score": 0.909
+            }
+          ]
+        },
+        {
+          "query": "У меня Suite. Можно остаться до 15:00 и не платить?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "06_faq.md",
+              "section": "Бесплатный ли поздний выезд в Suite?",
+              "score": 1.0
+            },
+            {
+              "source": "03_rooms.md",
+              "section": "Suite 401",
+              "score": 0.9619
+            },
+            {
+              "source": "03_rooms.md",
+              "section": "Завтрак и поздний выезд",
+              "score": 0.961
+            },
+            {
+              "source": "01_policies.md",
+              "section": "Поздний выезд",
+              "score": 0.9202
+            }
+          ]
+        },
+        {
+          "query": "Куда деть чемоданы после выезда, если поезд вечером?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "15_services.md",
+              "section": "Багаж и необычный багаж",
+              "score": 1.0
+            },
+            {
+              "source": "02_amenities.md",
+              "section": "Конференц-зал, деловые услуги и багаж",
+              "score": 0.9894
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Можно ли оставить багаж до заезда?",
+              "score": 0.9846
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Можно ли выехать позже 12:00?",
+              "score": 0.9744
+            }
+          ]
+        },
+        {
+          "query": "Нужно постирать рубашку за 4 часа. Это возможно?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "02_amenities.md",
+              "section": "Прачечная и химчистка",
+              "score": 1.0
+            },
+            {
+              "source": "15_services.md",
+              "section": "Прачечная, прайс и химчистка",
+              "score": 0.9764
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Есть ли прачечная?",
+              "score": 0.9448
+            },
+            {
+              "source": "15_services.md",
+              "section": "Прачечная, прайс и химчистка",
+              "score": 0.9075
+            }
+          ]
+        },
+        {
+          "query": "Можно ли 10-летнему ребёнку в сауну?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "06_faq.md",
+              "section": "С какого возраста пускают в сауну?",
+              "score": 1.0
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Можно ли с ребёнком в спа?",
+              "score": 1.0
+            },
+            {
+              "source": "07_spa.md",
+              "section": "Правила посещения спа и детское время",
+              "score": 0.9685
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Есть ли детские спа-процедуры?",
+              "score": 0.947
+            }
+          ]
+        },
+        {
+          "query": "Мы придём на завтрак в 11:00. Ещё кормят?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "06_faq.md",
+              "section": "Во сколько завтрак?",
+              "score": 1.0
+            },
+            {
+              "source": "04_dining.md",
+              "section": "Завтрак в номер",
+              "score": 0.9779
+            },
+            {
+              "source": "02_amenities.md",
+              "section": "Завтрак",
+              "score": 0.9764
+            },
+            {
+              "source": "04_dining.md",
+              "section": "Ресторан «Причал»: завтрак, обед и ужин",
+              "score": 0.9764
+            }
+          ]
+        },
+        {
+          "query": "Подойдёт ли Deluxe 201 для семьи с двумя детьми?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "03_rooms.md",
+              "section": "Deluxe 201",
+              "score": 1.0
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Сколько гостей вмещает Deluxe?",
+              "score": 0.9845
+            },
+            {
+              "source": "11_kids.md",
+              "section": "Family-номера",
+              "score": 0.9611
+            },
+            {
+              "source": "03_rooms.md",
+              "section": "Family 301",
+              "score": 0.9416
+            }
+          ]
+        },
+        {
+          "query": "Нас пятеро. В каком номере можно жить?",
+          "rank": 2,
+          "top": [
+            {
+              "source": "01_policies.md",
+              "section": "Дети, вместимость и детская кроватка",
+              "score": 1.0
+            },
+            {
+              "source": "00_profile.md",
+              "section": "Номерной фонд и базовые тарифы",
+              "score": 0.9463
+            },
+            {
+              "source": "03_rooms.md",
+              "section": "Family 302 — временно закрыт",
+              "score": 0.9424
+            },
+            {
+              "source": "10_accessibility.md",
+              "section": "Адаптированный номер 102",
+              "score": 0.9259
+            }
+          ]
+        },
+        {
+          "query": "Можно ли посадить 50 человек в конференц-зале театром?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "06_faq.md",
+              "section": "Есть ли конференц-зал?",
+              "score": 1.0
+            },
+            {
+              "source": "08_events.md",
+              "section": "Конференц-зал «Гавань» и оборудование",
+              "score": 0.9761
+            },
+            {
+              "source": "00_profile.md",
+              "section": "Конференции и мероприятия",
+              "score": 0.9761
+            },
+            {
+              "source": "02_amenities.md",
+              "section": "Конференц-зал, деловые услуги и багаж",
+              "score": 0.9385
+            }
+          ]
+        },
+        {
+          "query": "Сколько будет стоить кофе-брейк на 20 человек?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "08_events.md",
+              "section": "Кофе-брейки и обеды",
+              "score": 1.0
+            },
+            {
+              "source": "08_events.md",
+              "section": "Деловые и свадебные пакеты",
+              "score": 1.0
+            },
+            {
+              "source": "04_dining.md",
+              "section": "Ресторан «Причал»: завтрак, обед и ужин",
+              "score": 0.9337
+            },
+            {
+              "source": "02_amenities.md",
+              "section": "Завтрак",
+              "score": 0.9051
+            }
+          ]
+        },
+        {
+          "query": "Разрешён ли фейерверк на свадьбе?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "08_events.md",
+              "section": "Банкеты и свадьбы",
+              "score": 1.0
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Можно ли провести свадьбу?",
+              "score": 0.9997
+            },
+            {
+              "source": "00_profile.md",
+              "section": "Ключевые запреты",
+              "score": 0.9776
+            },
+            {
+              "source": "13_safety.md",
+              "section": "Запреты, самокаты и дроны",
+              "score": 0.9685
+            }
+          ]
+        },
+        {
+          "query": "Можно ли оплатить спа-массаж баллами «Морского клуба»?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "14_loyalty.md",
+              "section": "Программа «Морской клуб» и вступление",
+              "score": 1.0
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Есть ли скидки?",
+              "score": 0.9761
+            },
+            {
+              "source": "14_loyalty.md",
+              "section": "Баллы: начисление и списание",
+              "score": 0.9761
+            },
+            {
+              "source": "14_loyalty.md",
+              "section": "Программа «Морской клуб» и вступление",
+              "score": 0.9458
+            }
+          ]
+        },
+        {
+          "query": "Забыл код от сейфа в номере. Что делать?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "13_safety.md",
+              "section": "Сейфы в номере и на стойке",
+              "score": 1.0
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Есть ли в номере сейф?",
+              "score": 0.9839
+            },
+            {
+              "source": "01_policies.md",
+              "section": "Ценности и ответственность",
+              "score": 0.9683
+            },
+            {
+              "source": "03_rooms.md",
+              "section": "Оснащение, уборка и мини-бар",
+              "score": 0.8593
+            }
+          ]
+        }
+      ],
+      "settings": {
+        "top_k": 4,
+        "candidates": 20,
+        "rag_min_score": 0.7,
+        "rerank_min_prob": 0.5,
+        "rerank_model": "gemini-decision-1"
+      }
+    },
+    {
+      "mode": "rerank",
+      "positive_cases": 20,
+      "evaluated": 20,
+      "skipped": 0,
+      "recall_at_candidates": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 0.9417,
+      "negative_cases": 0,
+      "false_positives": 0,
+      "false_positive_queries": [],
+      "misses": [],
+      "details": [
+        {
+          "query": "Куда пойти купаться в декабре, если на улице холодно?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "02_amenities.md",
+              "section": "Крытый бассейн в спа-центре",
+              "score": 0.8626
+            },
+            {
+              "source": "07_spa.md",
+              "section": "Спа-центр «Глубина» и крытый бассейн",
+              "score": 0.8511
+            },
+            {
+              "source": "07_spa.md",
+              "section": "Открытый бассейн на крыше и спа",
+              "score": 0.8143
+            },
+            {
+              "source": "00_profile.md",
+              "section": "Спа и бассейны",
+              "score": 0.7825
+            }
+          ]
+        },
+        {
+          "query": "В каком ресторане подают устрицы и есть сырой бар?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "04_dining.md",
+              "section": "Ресторан «Соль»",
+              "score": 0.9365
+            },
+            {
+              "source": "00_profile.md",
+              "section": "Рестораны, бары и рум-сервис",
+              "score": 0.8037
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Где поужинать морепродуктами?",
+              "score": 0.7316
+            },
+            {
+              "source": "04_dining.md",
+              "section": "Почему «Соль» закрыта в понедельник",
+              "score": 0.6436
+            }
+          ]
+        },
+        {
+          "query": "Хотим морепродукты в понедельник вечером — куда идти?",
+          "rank": 2,
+          "top": [
+            {
+              "source": "04_dining.md",
+              "section": "Почему «Соль» закрыта в понедельник",
+              "score": 0.8398
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Где поужинать морепродуктами?",
+              "score": 0.7484
+            },
+            {
+              "source": "00_profile.md",
+              "section": "Рестораны, бары и рум-сервис",
+              "score": 0.7084
+            },
+            {
+              "source": "05_concierge.md",
+              "section": "Рестораны рядом с отелем",
+              "score": 0.7071
+            }
+          ]
+        },
+        {
+          "query": "У нас фургон высотой 2,4 метра с боксом на крыше. Где припарковаться?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "02_amenities.md",
+              "section": "Парковка для высоких автомобилей",
+              "score": 0.9405
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Куда поставить высокий микроавтобус?",
+              "score": 0.8149
+            },
+            {
+              "source": "00_profile.md",
+              "section": "Парковка и транспорт",
+              "score": 0.6762
+            },
+            {
+              "source": "02_amenities.md",
+              "section": "Подземная парковка",
+              "score": 0.6334
+            }
+          ]
+        },
+        {
+          "query": "Можно ли оставить электромобиль на зарядке на всю ночь?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "02_amenities.md",
+              "section": "Парковка для электромобилей",
+              "score": 0.8291
+            },
+            {
+              "source": "13_safety.md",
+              "section": "Запреты, самокаты и дроны",
+              "score": 0.5666
+            },
+            {
+              "source": "00_profile.md",
+              "section": "Парковка и транспорт",
+              "score": 0.5519
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Есть ли зарядка для электромобилей?",
+              "score": 0.5204
+            }
+          ]
+        },
+        {
+          "query": "Ребёнку 3 года. Пустят ли его в крытый бассейн?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "07_spa.md",
+              "section": "Правила посещения спа и детское время",
+              "score": 0.926
+            },
+            {
+              "source": "11_kids.md",
+              "section": "Бассейны для детей",
+              "score": 0.9242
+            },
+            {
+              "source": "07_spa.md",
+              "section": "Правила посещения спа и детское время",
+              "score": 0.9221
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Можно ли с ребёнком в бассейн?",
+              "score": 0.8918
+            }
+          ]
+        },
+        {
+          "query": "Мы приедем на поезде в 7 утра. Можно ли заселиться сразу?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "01_policies.md",
+              "section": "Ранний заезд",
+              "score": 0.8135
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Можно ли заехать раньше 14:00?",
+              "score": 0.7815
+            },
+            {
+              "source": "01_policies.md",
+              "section": "Заезд и выезд",
+              "score": 0.6907
+            },
+            {
+              "source": "00_profile.md",
+              "section": "Время заезда и выезда",
+              "score": 0.6218
+            }
+          ]
+        },
+        {
+          "query": "Сколько доплатить, если я хочу остаться в номере до 16:00?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "00_profile.md",
+              "section": "Время заезда и выезда",
+              "score": 0.8547
+            },
+            {
+              "source": "01_policies.md",
+              "section": "Поздний выезд",
+              "score": 0.8402
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Можно ли выехать позже 12:00?",
+              "score": 0.7926
+            },
+            {
+              "source": "00_profile.md",
+              "section": "Номерной фонд и базовые тарифы",
+              "score": 0.7193
+            }
+          ]
+        },
+        {
+          "query": "У меня Suite. Можно остаться до 15:00 и не платить?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "01_policies.md",
+              "section": "Поздний выезд",
+              "score": 0.8665
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Бесплатный ли поздний выезд в Suite?",
+              "score": 0.8198
+            },
+            {
+              "source": "03_rooms.md",
+              "section": "Suite 401",
+              "score": 0.8001
+            },
+            {
+              "source": "03_rooms.md",
+              "section": "Suite 402",
+              "score": 0.7675
+            }
+          ]
+        },
+        {
+          "query": "Куда деть чемоданы после выезда, если поезд вечером?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "15_services.md",
+              "section": "Багаж и необычный багаж",
+              "score": 0.9334
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Можно ли оставить багаж до заезда?",
+              "score": 0.7812
+            },
+            {
+              "source": "01_policies.md",
+              "section": "Заезд и выезд",
+              "score": 0.7252
+            },
+            {
+              "source": "15_services.md",
+              "section": "Багаж и необычный багаж",
+              "score": 0.5927
+            }
+          ]
+        },
+        {
+          "query": "Нужно постирать рубашку за 4 часа. Это возможно?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "02_amenities.md",
+              "section": "Прачечная и химчистка",
+              "score": 0.9327
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Есть ли прачечная?",
+              "score": 0.8804
+            },
+            {
+              "source": "15_services.md",
+              "section": "Прачечная, прайс и химчистка",
+              "score": 0.8482
+            },
+            {
+              "source": "15_services.md",
+              "section": "Прачечная, прайс и химчистка",
+              "score": 0.5623
+            }
+          ]
+        },
+        {
+          "query": "Можно ли 10-летнему ребёнку в сауну?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "06_faq.md",
+              "section": "С какого возраста пускают в сауну?",
+              "score": 0.9465
+            },
+            {
+              "source": "07_spa.md",
+              "section": "Правила посещения спа и детское время",
+              "score": 0.9171
+            },
+            {
+              "source": "07_spa.md",
+              "section": "Сауна и хаммам",
+              "score": 0.9013
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Можно ли с ребёнком в спа?",
+              "score": 0.8914
+            }
+          ]
+        },
+        {
+          "query": "Мы придём на завтрак в 11:00. Ещё кормят?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "06_faq.md",
+              "section": "Во сколько завтрак?",
+              "score": 0.8741
+            },
+            {
+              "source": "02_amenities.md",
+              "section": "Завтрак",
+              "score": 0.8178
+            },
+            {
+              "source": "04_dining.md",
+              "section": "Ресторан «Причал»: завтрак, обед и ужин",
+              "score": 0.8117
+            },
+            {
+              "source": "04_dining.md",
+              "section": "Завтрак в номер",
+              "score": 0.8109
+            }
+          ]
+        },
+        {
+          "query": "Подойдёт ли Deluxe 201 для семьи с двумя детьми?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "03_rooms.md",
+              "section": "Deluxe 201",
+              "score": 0.8831
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Сколько гостей вмещает Deluxe?",
+              "score": 0.8063
+            },
+            {
+              "source": "03_rooms.md",
+              "section": "Deluxe 202",
+              "score": 0.7558
+            },
+            {
+              "source": "01_policies.md",
+              "section": "Дети, вместимость и детская кроватка",
+              "score": 0.7257
+            }
+          ]
+        },
+        {
+          "query": "Нас пятеро. В каком номере можно жить?",
+          "rank": 3,
+          "top": [
+            {
+              "source": "01_policies.md",
+              "section": "Дети, вместимость и детская кроватка",
+              "score": 0.7887
+            },
+            {
+              "source": "03_rooms.md",
+              "section": "Family 302 — временно закрыт",
+              "score": 0.762
+            },
+            {
+              "source": "11_kids.md",
+              "section": "Family-номера",
+              "score": 0.6446
+            },
+            {
+              "source": "10_accessibility.md",
+              "section": "Адаптированный номер 102",
+              "score": 0.6173
+            }
+          ]
+        },
+        {
+          "query": "Можно ли посадить 50 человек в конференц-зале театром?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "08_events.md",
+              "section": "Конференц-зал «Гавань» и оборудование",
+              "score": 0.9387
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Есть ли конференц-зал?",
+              "score": 0.8758
+            },
+            {
+              "source": "02_amenities.md",
+              "section": "Конференц-зал, деловые услуги и багаж",
+              "score": 0.8724
+            },
+            {
+              "source": "00_profile.md",
+              "section": "Конференции и мероприятия",
+              "score": 0.8437
+            }
+          ]
+        },
+        {
+          "query": "Сколько будет стоить кофе-брейк на 20 человек?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "08_events.md",
+              "section": "Кофе-брейки и обеды",
+              "score": 0.8341
+            },
+            {
+              "source": "08_events.md",
+              "section": "Деловые и свадебные пакеты",
+              "score": 0.7302
+            },
+            {
+              "source": "02_amenities.md",
+              "section": "Конференц-зал, деловые услуги и багаж",
+              "score": 0.4142
+            },
+            {
+              "source": "08_events.md",
+              "section": "Корпоративные мероприятия и тимбилдинг",
+              "score": 0.4126
+            }
+          ]
+        },
+        {
+          "query": "Разрешён ли фейерверк на свадьбе?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "08_events.md",
+              "section": "Звук, ограничения и документы",
+              "score": 0.8607
+            },
+            {
+              "source": "13_safety.md",
+              "section": "Запреты, самокаты и дроны",
+              "score": 0.8419
+            },
+            {
+              "source": "01_policies.md",
+              "section": "Запреты, штрафы и утеря ключа",
+              "score": 0.836
+            },
+            {
+              "source": "08_events.md",
+              "section": "Банкеты и свадьбы",
+              "score": 0.8258
+            }
+          ]
+        },
+        {
+          "query": "Можно ли оплатить спа-массаж баллами «Морского клуба»?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "14_loyalty.md",
+              "section": "Баллы: начисление и списание",
+              "score": 0.7172
+            },
+            {
+              "source": "14_loyalty.md",
+              "section": "Уровни Bronze, Silver и Gold",
+              "score": 0.5284
+            },
+            {
+              "source": "14_loyalty.md",
+              "section": "Уровни Bronze, Silver и Gold",
+              "score": 0.5152
+            },
+            {
+              "source": "14_loyalty.md",
+              "section": "Программа «Морской клуб» и вступление",
+              "score": 0.5106
+            }
+          ]
+        },
+        {
+          "query": "Забыл код от сейфа в номере. Что делать?",
+          "rank": 1,
+          "top": [
+            {
+              "source": "13_safety.md",
+              "section": "Сейфы в номере и на стойке",
+              "score": 0.9091
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Можно ли прийти в ресторан в купальнике?",
+              "score": 0.5855
+            },
+            {
+              "source": "01_policies.md",
+              "section": "Ценности и ответственность",
+              "score": 0.4898
+            },
+            {
+              "source": "06_faq.md",
+              "section": "Есть ли в номере сейф?",
+              "score": 0.466
+            }
+          ]
+        }
+      ],
+      "settings": {
+        "top_k": 4,
+        "candidates": 20,
+        "rag_min_score": 0.7,
+        "rerank_min_prob": 0.5,
+        "rerank_model": "gemini-decision-1"
+      }
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "version": 2,
+  "description": "Hard-subset: перефразированные вопросы без дословных совпадений с FAQ и близкие пары тем. Нужен, чтобы видеть вклад гибрида и реранка там, где dense-поиск путается.",
+  "cases": [
+    {
+      "query": "Куда пойти купаться в декабре, если на улице холодно?",
+      "expect": [
+        {"source": "02_amenities.md", "section": "Крытый бассейн в спа-центре"},
+        {"source": "07_spa.md", "section": "Спа-центр «Глубина» и крытый бассейн"},
+        {"source": "06_faq.md", "section": "Где поплавать зимой?"},
+        {"source": "00_profile.md", "section": "Спа и бассейны"}
+      ]
+    },
+    {
+      "query": "В каком ресторане подают устрицы и есть сырой бар?",
+      "expect": [
+        {"source": "04_dining.md", "section": "Ресторан «Соль»"},
+        {"source": "06_faq.md", "section": "Где поужинать морепродуктами?"},
+        {"source": "00_profile.md", "section": "Рестораны, бары и рум-сервис"}
+      ]
+    },
+    {
+      "query": "Хотим морепродукты в понедельник вечером — куда идти?",
+      "expect_all": [
+        [
+          {"source": "04_dining.md", "section": "Почему «Соль» закрыта в понедельник"},
+          {"source": "06_faq.md", "section": "Какой ресторан закрыт в понедельник?"},
+          {"source": "00_profile.md", "section": "Рестораны, бары и рум-сервис"}
+        ],
+        [
+          {"source": "04_dining.md", "section": "Ресторан «Причал»: завтрак, обед и ужин"},
+          {"source": "06_faq.md", "section": "Где поужинать морепродуктами?"},
+          {"source": "00_profile.md", "section": "Рестораны, бары и рум-сервис"}
+        ]
+      ]
+    },
+    {
+      "query": "У нас фургон высотой 2,4 метра с боксом на крыше. Где припарковаться?",
+      "expect": [
+        {"source": "02_amenities.md", "section": "Парковка для высоких автомобилей"},
+        {"source": "06_faq.md", "section": "Куда поставить высокий микроавтобус?"},
+        {"source": "00_profile.md", "section": "Парковка и транспорт"}
+      ]
+    },
+    {
+      "query": "Можно ли оставить электромобиль на зарядке на всю ночь?",
+      "expect": [
+        {"source": "02_amenities.md", "section": "Парковка для электромобилей"},
+        {"source": "06_faq.md", "section": "Есть ли зарядка для электромобилей?"},
+        {"source": "00_profile.md", "section": "Парковка и транспорт"}
+      ]
+    },
+    {
+      "query": "Ребёнку 3 года. Пустят ли его в крытый бассейн?",
+      "expect": [
+        {"source": "02_amenities.md", "section": "Крытый бассейн в спа-центре"},
+        {"source": "07_spa.md", "section": "Правила посещения спа и детское время"},
+        {"source": "11_kids.md", "section": "Бассейны для детей"},
+        {"source": "06_faq.md", "section": "Можно ли с ребёнком в бассейн?"},
+        {"source": "00_profile.md", "section": "Спа и бассейны"}
+      ]
+    },
+    {
+      "query": "Мы приедем на поезде в 7 утра. Можно ли заселиться сразу?",
+      "expect": [
+        {"source": "01_policies.md", "section": "Ранний заезд"},
+        {"source": "06_faq.md", "section": "Можно ли заехать раньше 14:00?"},
+        {"source": "00_profile.md", "section": "Время заезда и выезда"}
+      ]
+    },
+    {
+      "query": "Сколько доплатить, если я хочу остаться в номере до 16:00?",
+      "expect": [
+        {"source": "01_policies.md", "section": "Поздний выезд"},
+        {"source": "03_rooms.md", "section": "Завтрак и поздний выезд"},
+        {"source": "06_faq.md", "section": "Можно ли выехать позже 12:00?"},
+        {"source": "00_profile.md", "section": "Время заезда и выезда"}
+      ]
+    },
+    {
+      "query": "У меня Suite. Можно остаться до 15:00 и не платить?",
+      "expect": [
+        {"source": "01_policies.md", "section": "Поздний выезд"},
+        {"source": "03_rooms.md", "section": "Завтрак и поздний выезд"},
+        {"source": "06_faq.md", "section": "Бесплатный ли поздний выезд в Suite?"},
+        {"source": "00_profile.md", "section": "Время заезда и выезда"}
+      ]
+    },
+    {
+      "query": "Куда деть чемоданы после выезда, если поезд вечером?",
+      "expect": [
+        {"source": "15_services.md", "section": "Багаж и необычный багаж"},
+        {"source": "06_faq.md", "section": "Можно ли оставить багаж до заезда?"},
+        {"source": "02_amenities.md", "section": "Конференц-зал, деловые услуги и багаж"}
+      ]
+    },
+    {
+      "query": "Нужно постирать рубашку за 4 часа. Это возможно?",
+      "expect": [
+        {"source": "02_amenities.md", "section": "Прачечная и химчистка"},
+        {"source": "15_services.md", "section": "Прачечная, прайс и химчистка"},
+        {"source": "06_faq.md", "section": "Есть ли прачечная?"}
+      ]
+    },
+    {
+      "query": "Можно ли 10-летнему ребёнку в сауну?",
+      "expect": [
+        {"source": "07_spa.md", "section": "Сауна и хаммам"},
+        {"source": "06_faq.md", "section": "С какого возраста пускают в сауну?"},
+        {"source": "11_kids.md", "section": "Бассейны для детей"},
+        {"source": "00_profile.md", "section": "Спа и бассейны"}
+      ]
+    },
+    {
+      "query": "Мы придём на завтрак в 11:00. Ещё кормят?",
+      "expect": [
+        {"source": "02_amenities.md", "section": "Завтрак"},
+        {"source": "06_faq.md", "section": "Во сколько завтрак?"},
+        {"source": "04_dining.md", "section": "Завтрак в номер"},
+        {"source": "00_profile.md", "section": "Рестораны, бары и рум-сервис"}
+      ]
+    },
+    {
+      "query": "Подойдёт ли Deluxe 201 для семьи с двумя детьми?",
+      "expect": [
+        {"source": "03_rooms.md", "section": "Deluxe 201"},
+        {"source": "03_rooms.md", "section": "Deluxe 202"},
+        {"source": "03_rooms.md", "section": "Family или Deluxe с диваном"},
+        {"source": "06_faq.md", "section": "Сколько гостей вмещает Deluxe?"},
+        {"source": "00_profile.md", "section": "Номерной фонд и базовые тарифы"}
+      ]
+    },
+    {
+      "query": "Нас пятеро. В каком номере можно жить?",
+      "expect_all": [
+        [
+          {"source": "03_rooms.md", "section": "Family 302 — временно закрыт"},
+          {"source": "00_profile.md", "section": "Номерной фонд и базовые тарифы"}
+        ],
+        [
+          {"source": "03_rooms.md", "section": "Family 301"},
+          {"source": "11_kids.md", "section": "Family-номера"},
+          {"source": "00_profile.md", "section": "Номерной фонд и базовые тарифы"}
+        ]
+      ]
+    },
+    {
+      "query": "Можно ли посадить 50 человек в конференц-зале театром?",
+      "expect": [
+        {"source": "08_events.md", "section": "Конференц-зал «Гавань» и оборудование"},
+        {"source": "06_faq.md", "section": "Есть ли конференц-зал?"},
+        {"source": "00_profile.md", "section": "Конференции и мероприятия"}
+      ]
+    },
+    {
+      "query": "Сколько будет стоить кофе-брейк на 20 человек?",
+      "expect": [
+        {"source": "08_events.md", "section": "Кофе-брейки и обеды"}
+      ]
+    },
+    {
+      "query": "Разрешён ли фейерверк на свадьбе?",
+      "expect": [
+        {"source": "08_events.md", "section": "Банкеты и свадьбы"},
+        {"source": "08_events.md", "section": "Деловые и свадебные пакеты"},
+        {"source": "08_events.md", "section": "Звук, ограничения и документы"},
+        {"source": "13_safety.md", "section": "Запреты, самокаты и дроны"},
+        {"source": "01_policies.md", "section": "Запреты, штрафы и утеря ключа"},
+        {"source": "00_profile.md", "section": "Ключевые запреты"}
+      ]
+    },
+    {
+      "query": "Можно ли оплатить спа-массаж баллами «Морского клуба»?",
+      "expect": [
+        {"source": "14_loyalty.md", "section": "Баллы: начисление и списание"},
+        {"source": "14_loyalty.md", "section": "Программа «Морской клуб» и вступление"},
+        {"source": "06_faq.md", "section": "Есть ли скидки?"}
+      ]
+    },
+    {
+      "query": "Забыл код от сейфа в номере. Что делать?",
+      "expect": [
+        {"source": "13_safety.md", "section": "Сейфы в номере и на стойке"},
+        {"source": "01_policies.md", "section": "Ценности и ответственность"}
+      ]
+    }
+  ]
+}
