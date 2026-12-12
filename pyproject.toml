@@ -15,7 +15,10 @@ select = ["E", "F", "W", "I", "B", "UP", "SIM"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-addopts = "-q --basetemp=.tmp/pytest"
+# --basetemp не задаём: pytest создаёт указанный каталог через mkdir() без
+# parents=True, поэтому в чистом клоне (где .tmp/ нет — он в .gitignore)
+# прогон падал с FileNotFoundError: '.tmp/pytest'.
+addopts = "-q"
 filterwarnings = [
     "ignore::DeprecationWarning:langgraph_supervisor.*",
 ]
