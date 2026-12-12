@@ -1,0 +1,46 @@
+[
+  {
+    "booking_id": "B001",
+    "guest_name": "John Doe",
+    "guest_email": "john.doe@example.com",
+    "room_id": "202",
+    "check_in_offset_days": -1,
+    "check_out_offset_days": 2,
+    "guests": 2,
+    "status": "checked_in",
+    "notes": "Поздний заезд, около 23:00"
+  },
+  {
+    "booking_id": "B002",
+    "guest_name": "Anna Petrova",
+    "guest_email": "anna.petrova@example.com",
+    "room_id": "101",
+    "check_in_offset_days": -3,
+    "check_out_offset_days": -1,
+    "guests": 1,
+    "status": "checked_out",
+    "notes": ""
+  },
+  {
+    "booking_id": "B003",
+    "guest_name": "Mikhail Ivanov",
+    "guest_email": "m.ivanov@example.com",
+    "room_id": "401",
+    "check_in_offset_days": 5,
+    "check_out_offset_days": 8,
+    "guests": 2,
+    "status": "confirmed",
+    "notes": "Годовщина свадьбы"
+  },
+  {
+    "booking_id": "B004",
+    "guest_name": "Elena Sidorova",
+    "guest_email": "e.sidorova@example.com",
+    "room_id": "201",
+    "check_in_offset_days": -10,
+    "check_out_offset_days": -7,
+    "guests": 2,
+    "status": "cancelled",
+    "notes": "Отменено гостем"
+  }
+]

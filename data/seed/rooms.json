@@ -1,0 +1,90 @@
+[
+  {
+    "room_id": "101",
+    "type": "Standard",
+    "price": 9000,
+    "currency": "RUB",
+    "capacity": 2,
+    "status": "available",
+    "floor": 1,
+    "view": "courtyard",
+    "bed": "twin"
+  },
+  {
+    "room_id": "102",
+    "type": "Standard",
+    "price": 8500,
+    "currency": "RUB",
+    "capacity": 2,
+    "status": "available",
+    "floor": 1,
+    "view": "city",
+    "bed": "queen"
+  },
+  {
+    "room_id": "201",
+    "type": "Deluxe",
+    "price": 16000,
+    "currency": "RUB",
+    "capacity": 2,
+    "status": "available",
+    "floor": 2,
+    "view": "sea",
+    "bed": "king"
+  },
+  {
+    "room_id": "202",
+    "type": "Deluxe",
+    "price": 18000,
+    "currency": "RUB",
+    "capacity": 3,
+    "status": "occupied",
+    "floor": 2,
+    "view": "sea",
+    "bed": "king + sofa"
+  },
+  {
+    "room_id": "301",
+    "type": "Family",
+    "price": 23000,
+    "currency": "RUB",
+    "capacity": 4,
+    "status": "available",
+    "floor": 3,
+    "view": "garden",
+    "bed": "king + sofa"
+  },
+  {
+    "room_id": "302",
+    "type": "Family",
+    "price": 22000,
+    "currency": "RUB",
+    "capacity": 5,
+    "status": "maintenance",
+    "floor": 3,
+    "view": "garden",
+    "bed": "king + bunk"
+  },
+  {
+    "room_id": "401",
+    "type": "Suite",
+    "price": 38000,
+    "currency": "RUB",
+    "capacity": 4,
+    "status": "available",
+    "floor": 4,
+    "view": "panoramic",
+    "bed": "king"
+  },
+  {
+    "room_id": "402",
+    "type": "Suite",
+    "price": 40000,
+    "currency": "RUB",
+    "capacity": 2,
+    "status": "available",
+    "floor": 4,
+    "view": "panoramic",
+    "bed": "king"
+  }
+]
