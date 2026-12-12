@@ -1,0 +1,39 @@
+# Окружение
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Секреты
+.env
+
+# Локальные данные и кэши
+data/hotel.db
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/pytest*/
+data/.pytest-tmp/
+data/test700/
+.uvcache/
+.pipcache/
+.deps/
+.tmp/
+.pytest-run/
+tmp2/
+.pipcheck/
+*.log
+
+# Артефакты агентских инструментов
+.agents/
+skills-lock.json
+AGENTS.md
+
+# IDE
+.vscode/
+.idea/

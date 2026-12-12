@@ -1,0 +1,21 @@
+[project]
+name = "hotel-ag-tren"
+version = "1.0.0"
+description = "Мультиагентный помощник отеля на LangGraph, FastAPI и Qdrant"
+requires-python = ">=3.11"
+readme = "README.md"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+exclude = [".venv", "data", ".tmp", "pytest-of-*"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --basetemp=.tmp/pytest"
+filterwarnings = [
+    "ignore::DeprecationWarning:langgraph_supervisor.*",
+]

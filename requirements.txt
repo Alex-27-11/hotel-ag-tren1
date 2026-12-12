@@ -1,0 +1,24 @@
+# Версии зафиксированы по проверенной комбинации (Windows, Python 3.12).
+# Полный список транзитивных зависимостей — в requirements.lock.
+# Ядро
+fastapi==0.162.1
+uvicorn[standard]==0.54.0
+
+# LangGraph / LangChain
+langgraph==1.2.20
+langgraph-supervisor==0.0.31
+langgraph-checkpoint-sqlite==3.1.3
+langchain==1.4.9
+langchain-google-genai==4.4.3
+# Decision API (client.decisions, модель gemini-decision-1) появился в 3.2.
+# langchain-google-genai требует >=2.20.0, верхней границы нет.
+google-genai==3.7.0
+
+# Векторная база и эмбеддинги
+qdrant-client==1.20.0
+
+# Конфигурация и утилиты
+pydantic==2.14.3
+pydantic-settings==2.16.2
+python-dotenv==1.2.4
+requests==2.34.2
