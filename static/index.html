@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Морская Гавань — помощник отеля</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9B%8E%EF%B8%8F%3C/text%3E%3C/svg%3E" />
+<style>
+  :root {
+    --bg: #071c1f;
+    --bg-2: #0b2a2d;
+    --panel: rgba(255, 255, 255, 0.055);
+    --panel-strong: rgba(255, 255, 255, 0.1);
+    --line: rgba(255, 255, 255, 0.12);
+    --text: #eef6f4;
+    --muted: #9db8b3;
+    --accent: #f2b544;
+    --accent-2: #39c5a8;
+    --user: linear-gradient(135deg, #1f7a6d, #15605a);
+    --radius: 18px;
+    --shadow: 0 24px 70px rgba(0, 0, 0, 0.45);
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--text);
+    background:
+      radial-gradient(1100px 600px at 85% -10%, rgba(57, 197, 168, 0.22), transparent 60%),
+      radial-gradient(900px 500px at 0% 100%, rgba(242, 181, 68, 0.12), transparent 55%),
+      linear-gradient(160deg, var(--bg), var(--bg-2) 55%, #061719);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+  .app {
+    width: min(960px, 100%);
+    height: min(92vh, 900px);
+    display: flex;
+    flex-direction: column;
+    background: rgba(6, 26, 29, 0.72);
+    border: 1px solid var(--line);
+    border-radius: 26px;
+    box-shadow: var(--shadow);
+    backdrop-filter: blur(18px);
+    overflow: hidden;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px 22px;
+    border-bottom: 1px solid var(--line);
+    background: linear-gradient(180deg, rgba(255,255,255,0.06), transparent);
+  }
+  .logo {
+    width: 46px; height: 46px; flex: 0 0 46px;
+    display: grid; place-items: center;
+    border-radius: 14px;
+    font-size: 22px;
+    background: linear-gradient(140deg, rgba(242,181,68,0.28), rgba(57,197,168,0.22));
+    border: 1px solid rgba(242,181,68,0.35);
+  }
+  .titles { flex: 1; min-width: 0; }
+  h1 { margin: 0; font-size: 17px; font-weight: 650; letter-spacing: .2px; }
+  .subtitle { margin-top: 3px; font-size: 12.5px; color: var(--muted); display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+  .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent-2); box-shadow: 0 0 10px var(--accent-2); display: inline-block; }
+  .dot.off { background: #e05555; box-shadow: 0 0 10px #e05555; }
+  .ghost {
+    border: 1px solid var(--line);
+    background: var(--panel);
+    color: var(--text);
+    border-radius: 12px;
+    padding: 9px 13px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: .18s;
+    white-space: nowrap;
+  }
+  .ghost:hover { background: var(--panel-strong); border-color: rgba(255,255,255,0.22); }
+
+  .chat {
+    flex: 1;
+    overflow-y: auto;
+    padding: 24px 22px 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    scroll-behavior: smooth;
+  }
+  .chat::-webkit-scrollbar { width: 8px; }
+  .chat::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.14); border-radius: 8px; }
+
+  .msg { display: flex; gap: 11px; max-width: 86%; animation: rise .28s ease both; }
+  .msg.user { align-self: flex-end; flex-direction: row-reverse; }
+  @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  .avatar {
+    width: 34px; height: 34px; flex: 0 0 34px;
+    border-radius: 11px;
+    display: grid; place-items: center;
+    font-size: 16px;
+    background: linear-gradient(140deg, rgba(57,197,168,0.3), rgba(255,255,255,0.06));
+    border: 1px solid var(--line);
+    margin-top: 2px;
+  }
+  .msg.user .avatar { background: linear-gradient(140deg, rgba(242,181,68,0.32), rgba(255,255,255,0.07)); }
+  .bubble {
+    padding: 13px 16px;
+    border-radius: var(--radius);
+    border-top-left-radius: 6px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    font-size: 14.5px;
+    line-height: 1.62;
+    overflow-wrap: anywhere;
+  }
+  .msg.user .bubble {
+    background: var(--user);
+    border-color: rgba(57,197,168,0.35);
+    border-top-left-radius: var(--radius);
+    border-top-right-radius: 6px;
+  }
+  .bubble p { margin: 0 0 8px; }
+  .bubble p:last-child { margin-bottom: 0; }
+  .bubble strong { color: #fff; }
+  .bubble ul, .bubble ol { margin: 4px 0 8px; padding-left: 20px; }
+  .bubble li { margin: 3px 0; }
+  .bubble code { background: rgba(0,0,0,0.3); padding: 1px 6px; border-radius: 6px; font-size: 13px; }
+  .bubble .gap { height: 8px; }
+  .meta { margin-top: 9px; display: flex; gap: 6px; flex-wrap: wrap; }
+  .tag {
+    font-size: 11px;
+    color: #bfe9df;
+    border: 1px solid rgba(57,197,168,0.3);
+    background: rgba(57,197,168,0.1);
+    border-radius: 999px;
+    padding: 2px 9px;
+    letter-spacing: .2px;
+  }
+
+  .typing { display: inline-flex; gap: 5px; align-items: center; padding: 4px 2px; }
+  .typing span { width: 7px; height: 7px; border-radius: 50%; background: var(--muted); animation: blink 1.3s infinite; }
+  .typing span:nth-child(2) { animation-delay: .18s; }
+  .typing span:nth-child(3) { animation-delay: .36s; }
+  @keyframes blink { 0%, 60%, 100% { opacity: .25; transform: translateY(0); } 30% { opacity: 1; transform: translateY(-3px); } }
+
+  .welcome { margin: auto 0; text-align: center; padding: 10px 12px 26px; }
+  .welcome h2 { margin: 6px 0 8px; font-size: 21px; font-weight: 650; }
+  .welcome p { margin: 0 auto 18px; color: var(--muted); font-size: 14px; max-width: 460px; line-height: 1.55; }
+  .chips { display: flex; gap: 9px; flex-wrap: wrap; justify-content: center; }
+  .chip {
+    border: 1px solid var(--line);
+    background: rgba(255,255,255,0.045);
+    color: var(--text);
+    border-radius: 999px;
+    padding: 9px 15px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: .18s;
+  }
+  .chip:hover { background: rgba(57,197,168,0.14); border-color: rgba(57,197,168,0.4); transform: translateY(-1px); }
+
+  footer { border-top: 1px solid var(--line); padding: 14px 18px 16px; background: rgba(4, 18, 20, 0.55); }
+  .composer {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 8px 8px 8px 14px;
+    transition: border-color .18s, box-shadow .18s;
+  }
+  .composer:focus-within { border-color: rgba(57,197,168,0.55); box-shadow: 0 0 0 3px rgba(57,197,168,0.1); }
+  textarea {
+    flex: 1;
+    resize: none;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: var(--text);
+    font: inherit;
+    font-size: 14.5px;
+    line-height: 1.5;
+    max-height: 130px;
+    padding: 8px 0;
+  }
+  textarea::placeholder { color: rgba(157, 184, 179, 0.7); }
+  .send {
+    width: 42px; height: 42px; flex: 0 0 42px;
+    border: 0; border-radius: 13px;
+    background: linear-gradient(135deg, var(--accent), #e09a1f);
+    color: #23180a;
+    font-size: 18px;
+    cursor: pointer;
+    display: grid; place-items: center;
+    transition: .18s;
+  }
+  .send:hover { filter: brightness(1.06); transform: translateY(-1px); }
+  .send:disabled { opacity: .45; cursor: not-allowed; transform: none; }
+  .hint { margin-top: 8px; text-align: center; font-size: 11.5px; color: rgba(157,184,179,0.65); }
+  @media (max-width: 640px) {
+    body { padding: 0; }
+    .app { height: 100vh; border-radius: 0; border: 0; }
+    .msg { max-width: 94%; }
+    header { padding: 14px 16px; }
+    .chat { padding: 18px 14px 6px; }
+  }
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <div class="logo">🛎️</div>
+    <div class="titles">
+      <h1>Морская Гавань · помощник гостя</h1>
+      <div class="subtitle">
+        <span class="dot" id="statusDot"></span>
+        <span id="statusText">подключение…</span>
+      </div>
+    </div>
+    <button class="ghost" id="newChat" title="Начать новый диалог">Новый диалог</button>
+  </header>
+
+  <main class="chat" id="chat">
+    <div class="welcome" id="welcome">
+      <div style="font-size: 34px">🌊</div>
+      <h2>Добро пожаловать в «Морскую Гавань»</h2>
+      <p>Помогу забронировать номер, расскажу о правилах и удобствах отеля, подскажу рестораны и экскурсии рядом.</p>
+      <div class="chips">
+        <button class="chip">Забронировать номер на выходные</button>
+        <button class="chip">Во сколько заезд и выезд?</button>
+        <button class="chip">Есть ли парковка?</button>
+        <button class="chip">Куда сходить с детьми?</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="composer">
+      <textarea id="input" rows="1" maxlength="4000" placeholder="Напишите сообщение…  (Enter — отправить, Shift+Enter — новая строка)"></textarea>
+      <button class="send" id="send" aria-label="Отправить">➤</button>
+    </div>
+    <div class="hint">Супервизор маршрутизирует запрос: бронирование · информация об отеле · консьерж</div>
+  </footer>
+</div>
+
+<script>
+(() => {
+  const chat = document.getElementById('chat');
+  const welcome = document.getElementById('welcome');
+  const input = document.getElementById('input');
+  const sendBtn = document.getElementById('send');
+  const newChatBtn = document.getElementById('newChat');
+  const statusDot = document.getElementById('statusDot');
+  const statusText = document.getElementById('statusText');
+
+  let threadId = sessionStorage.getItem('hotel_thread') || null;
+  let busy = false;
+
+  const escapeHtml = (value) => value
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+
+  const inline = (text) => text
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/`([^`]+)`/g, '<code>$1</code>');
+
+  function renderMarkdown(raw) {
+    const lines = escapeHtml(raw).split(/\r?\n/);
+    let html = '';
+    let list = null;
+    let listTag = 'ul';
+    const closeList = () => {
+      if (list) { html += '<' + listTag + '>' + list.join('') + '</' + listTag + '>'; list = null; }
+    };
+    const pushItem = (tag, item) => {
+      if (list && listTag !== tag) closeList();
+      if (!list) { list = []; listTag = tag; }
+      list.push('<li>' + inline(item) + '</li>');
+    };
+    for (const line of lines) {
+      const bullet = line.match(/^\s*[-*•]\s+(.*)$/);
+      const numbered = line.match(/^\s*\d+[.)]\s+(.*)$/);
+      if (bullet) { pushItem('ul', bullet[1]); continue; }
+      if (numbered) { pushItem('ol', numbered[1]); continue; }
+      closeList();
+      if (!line.trim()) { html += '<div class="gap"></div>'; continue; }
+      html += '<p>' + inline(line) + '</p>';
+    }
+    closeList();
+    return html;
+  }
+
+  function addMessage(role, text, agents = []) {
+    welcome.style.display = 'none';
+    const wrap = document.createElement('div');
+    wrap.className = 'msg ' + role;
+    const avatar = document.createElement('div');
+    avatar.className = 'avatar';
+    avatar.textContent = role === 'user' ? '🙋' : '🛎️';
+    const bubble = document.createElement('div');
+    bubble.className = 'bubble';
+    bubble.innerHTML = renderMarkdown(text);
+    if (agents.length && role === 'assistant') {
+      const meta = document.createElement('div');
+      meta.className = 'meta';
+      const labels = { booking_agent: 'бронирование', info_agent: 'информация', concierge_agent: 'консьерж' };
+      agents.forEach((name) => {
+        const tag = document.createElement('span');
+        tag.className = 'tag';
+        tag.textContent = labels[name] || name;
+        meta.appendChild(tag);
+      });
+      bubble.appendChild(meta);
+    }
+    wrap.appendChild(avatar);
+    wrap.appendChild(bubble);
+    chat.appendChild(wrap);
+    chat.scrollTop = chat.scrollHeight;
+    return wrap;
+  }
+
+  function addTyping() {
+    const wrap = document.createElement('div');
+    wrap.className = 'msg assistant';
+    wrap.id = 'typing';
+    wrap.innerHTML = '<div class="avatar">🛎️</div><div class="bubble"><div class="typing"><span></span><span></span><span></span></div></div>';
+    chat.appendChild(wrap);
+    chat.scrollTop = chat.scrollHeight;
+  }
+
+  function removeTyping() {
+    const node = document.getElementById('typing');
+    if (node) node.remove();
+  }
+
+  async function send(text) {
+    const message = (text || input.value).trim();
+    if (!message || busy) return;
+    busy = true;
+    sendBtn.disabled = true;
+    input.value = '';
+    input.style.height = 'auto';
+    addMessage('user', message);
+    addTyping();
+    try {
+      const response = await fetch('/api/chat', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ message, thread_id: threadId })
+      });
+      const data = await response.json().catch(() => ({}));
+      removeTyping();
+      if (!response.ok) {
+        addMessage('assistant', data.detail || 'Не удалось получить ответ. Попробуйте ещё раз.');
+        return;
+      }
+      threadId = data.thread_id;
+      sessionStorage.setItem('hotel_thread', threadId);
+      addMessage('assistant', data.reply, data.agents_used || []);
+    } catch (error) {
+      removeTyping();
+      addMessage('assistant', 'Сервис недоступен: ' + error.message);
+    } finally {
+      busy = false;
+      sendBtn.disabled = false;
+      input.focus();
+    }
+  }
+
+  function setStatus(online, text) {
+    statusDot.classList.toggle('off', !online);
+    statusText.textContent = text;
+  }
+
+  async function checkHealth() {
+    try {
+      const response = await fetch('/api/health');
+      const data = await response.json();
+      if (!response.ok || !data.graph_ready) {
+        setStatus(false, 'агент не готов — проверьте .env и Qdrant');
+        return;
+      }
+      const rag = data.rag && data.rag.ready ? `RAG: ${data.rag.points} фрагментов` : 'RAG не готов';
+      setStatus(true, `${data.models.supervisor} → ${data.models.subagent} · ${rag}`);
+    } catch (error) {
+      setStatus(false, 'нет связи с API');
+    }
+  }
+
+  sendBtn.addEventListener('click', () => send());
+  input.addEventListener('keydown', (event) => {
+    if (event.key === 'Enter' && !event.shiftKey) {
+      event.preventDefault();
+      send();
+    }
+  });
+  input.addEventListener('input', () => {
+    input.style.height = 'auto';
+    input.style.height = Math.min(input.scrollHeight, 130) + 'px';
+  });
+  document.querySelectorAll('.chip').forEach((chip) => {
+    chip.addEventListener('click', () => send(chip.textContent));
+  });
+  newChatBtn.addEventListener('click', () => {
+    threadId = null;
+    sessionStorage.removeItem('hotel_thread');
+    chat.innerHTML = '';
+    chat.appendChild(welcome);
+    welcome.style.display = '';
+    input.focus();
+  });
+
+  checkHealth();
+  setInterval(checkHealth, 30000);
+  input.focus();
+})();
+</script>
+</body>
+</html>
